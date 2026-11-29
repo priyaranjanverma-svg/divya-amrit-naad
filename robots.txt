@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://priyaranjanverma-svg.github.io/divya-amrit-naad/sitemap.xml
